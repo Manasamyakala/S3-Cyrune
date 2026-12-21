@@ -41,8 +41,8 @@ const LIFECYCLE = ['Intake', 'Approve', 'Qualify', 'Deliver', 'Settle'];
 export function LandingPage() {
   return (
     <div className="min-h-screen bg-sky-50 text-slate-900">
-      <header className="sticky top-0 z-20 border-b border-sky-100 bg-white/90 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <header className="sticky top-0 z-20 border-b border-sky-100 bg-[#f5fbff]">
+        <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl crystal-gradient-btn text-sm font-extrabold text-white">S3</div>
             <div>
@@ -58,7 +58,7 @@ export function LandingPage() {
       </header>
 
       <section className="relative overflow-hidden border-b border-sky-100 bg-sky-50">
-        <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
+        <div className="mx-auto max-w-[1440px] px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
           <div className="max-w-3xl">
             <Badge tone="crystal" className="mb-3">India-first managed marketplace · Telugu · Hindi · English</Badge>
             <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:leading-[1.1]">
@@ -87,7 +87,7 @@ export function LandingPage() {
         </div>
       </section>
 
-      <section id="dashboards" className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <section id="dashboards" className="mx-auto max-w-[1440px] px-4 py-8 sm:px-6 lg:px-8">
         <div className="mb-5">
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-sky-600">Role-based architecture</p>
           <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Four dynamic dashboards. Zero static data.</h2>
@@ -117,7 +117,7 @@ export function LandingPage() {
       </section>
 
       <section className="border-t border-sky-100 bg-sky-50 py-7">
-        <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:grid-cols-3 sm:px-6 lg:px-8">
+        <div className="mx-auto grid max-w-[1440px] gap-6 px-4 sm:grid-cols-3 sm:px-6 lg:px-8">
           <div className="flex gap-3.5">
             <Lock className="mt-0.5 h-5 w-5 shrink-0 text-sky-600" />
             <div><h4 className="text-sm font-semibold text-slate-900">Deny-by-default RLS</h4>
@@ -136,13 +136,17 @@ export function LandingPage() {
         </div>
       </section>
       <footer className="border-t border-sky-100 bg-sky-50 py-4">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 text-xs text-slate-500 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-4 text-xs text-slate-500 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-sky-500" /><span>S3 — Safe Security Service · Operating Blueprint Implementation</span></div>
         </div>
       </footer>
     </div>
   );
 }
+
+
+
+
 
 
 
