@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { AlertTriangle, ArrowLeft, Lock, Mail, ShieldCheck, User } from 'lucide-react';
 import { isSupabaseConfigured, supabase } from '@/lib/supabase';
-import { Button, Card } from '@/components/ui';
+
 
 export function AuthPage() {
   const navigate = useNavigate();
